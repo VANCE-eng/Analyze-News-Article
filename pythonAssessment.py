@@ -110,10 +110,14 @@ def main():
 
         print("\n----------- ANALYSIS RESULTS -----------")
 
-        print(
-            f"Occurrences of '{search_word}': "
-            f"{count_specific_word(article, search_word)}"
-        )
+        if search_word:
+            print(
+                f"Occurrences of '{search_word}': "
+                f"{count_specific_word(article, search_word)}"
+            )
+        else:
+            print("No search word was entered.")
+            print("Specific word count: 0")
 
         print(
             f"Most common word: "
